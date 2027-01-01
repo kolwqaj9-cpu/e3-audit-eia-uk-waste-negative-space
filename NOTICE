@@ -1,0 +1,7 @@
+Statutory Permit-to-Enforcement Set Difference (E \ P) in U.K. Regulated Waste Operations: Corporate Audit & Duty-of-Care Supplement
+
+Source: U.K. Environment Agency public waste permit / enforcement registers and HSE notices. Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+Data derived from public registers. U.S. federal records (MSHA, CMS/NPPES) are in the U.S. Public Domain (17 U.S.C. 105). U.K. public sector information is licensed under the Open Government Licence v3.0. Not affiliated with or endorsed by any government agency. Organisational/corporate entities only; no natural-person data; Non-FCRA. Outputs are objective set-differences and hash comparisons of public records, not legal advice and not a finding of liability.
+
+Point-in-time snapshot: snapshot_ts_utc = 2027-01-01T03:20:00Z. Data reflects public register status only as of that snapshot; it does not represent current real-time legal status.
+Probabilistic blind screen and Non-FCRA notice: the client-side zero-upload OMGBLM57 v2 Bloom screen has a theoretical hash-collision false-positive rate of <= 0.1%. It covers organisations only (no natural persons) and is NOT a FCRA consumer report. All outputs are objective set-differences and hash-fingerprint comparisons of public records; they are not legal advice and do not constitute any finding of wrongdoing or liability.

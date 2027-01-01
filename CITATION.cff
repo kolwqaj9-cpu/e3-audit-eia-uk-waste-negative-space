@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Statutory Permit-to-Enforcement Set Difference (E \ P) in U.K. Regulated Waste Operations: Corporate Audit & Duty-of-Care Supplement"
+type: dataset
+authors:
+  - name: "Determination Data"
+publisher:
+  name: "Strata Data LLC (dba Determination Data)"
+version: "1.0.0"
+date-released: "2027-01-01"
+license: "CC0-1.0"
+abstract: "Statutory permit-to-enforcement set difference (E \ P) in U.K. regulated waste operations: 9570 permits / 5625 normalised holders vs 7696 enforcement actions / 4446 distinct subjects; 6099 actions / 4015 subjects outside the valid permit set. Open Government Licence v3.0; corporate entities only; Non-FCRA."
+keywords:
+  - "audit"
+  - "forensic accounting"
+  - "environmental impact assessment"
+  - "UK waste"
+  - "set difference"
+  - "supply chain due diligence"
+  - "duty of care"
+url: "https://determinationdata.com/checkout/mor?sku=DD-AUD-6D-E3-149"
+identifiers:
+  - type: url
+    value: "https://determinationdata.com/checkout/mor?sku=DD-AUD-6D-E3-149"
+    description: "Stable self-serve dataset URL (checkout/mor deep link)"

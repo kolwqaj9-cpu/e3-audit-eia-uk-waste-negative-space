@@ -1,0 +1,8 @@
+# Statutory Permit-to-Enforcement Set Difference (E \ P) in U.K. Regulated Waste Operations: Corporate Audit & Duty-of-Care Supplement
+snapshot_ts_utc: 2027-01-01T03:20:00Z
+sku: DD-AUD-6D-E3-149
+url: https://determinationdata.com/checkout/mor?sku=DD-AUD-6D-E3-149
+citation: Determination Data. (2027). Statutory permit-to-enforcement set difference (E \ P) in U.K. regulated waste operations: Corporate audit & duty-of-care supplement [Data set]. https://determinationdata.com/checkout/mor?sku=DD-AUD-6D-E3-149
+blind_index: OMGBLM57v2 n_keys=15195 m=262144 k=10 fpr<=0.00027137
+license: CC0-1.0 (data); Data derived from public registers. U.S. federal records (MSHA, CMS/NPPES) are in the U.S. Public Domain (17 U.S.C. 105). U.K. public sector information is licensed under the Open Government Licence v3.0. Not affiliated with or endorsed by any government agency. Organisational/corporate entities only; no natural-person data; Non-FCRA. Outputs are objective set-differences and hash comparisons of public records, not legal advice and not a finding of liability.
+delivery: determinationdata.com/checkout/mor (self-serve) or records@determinationdata.com (written)
